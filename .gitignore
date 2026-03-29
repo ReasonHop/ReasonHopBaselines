@@ -1,0 +1,13 @@
+# Data files
+*.jsonl
+
+# Claude settings
+.claude/
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Model weights
+roberta_musique_qa/
+roberta_hotpotqa/

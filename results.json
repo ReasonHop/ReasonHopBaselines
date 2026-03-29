@@ -1,0 +1,27 @@
+{
+  "baseline_1_roberta_all_paragraphs": {
+    "exact_match": 0.0,
+    "f1": 0.0,
+    "num_examples": 20
+  },
+  "baseline_2_bm25_roberta": {
+    "exact_match": 0.0,
+    "f1": 0.0,
+    "num_examples": 20,
+    "bm25_top_n": 5
+  },
+  "baseline_3_supporting_facts_roberta": {
+    "exact_match": 0.0,
+    "f1": 5.0361197110423115,
+    "num_examples": 20
+  },
+  "config": {
+    "model": "roberta-base",
+    "num_epochs": 1,
+    "batch_size": 4,
+    "max_train_samples": 50,
+    "max_dev_samples": 20,
+    "bm25_top_n": 5,
+    "device": "cpu"
+  }
+}
